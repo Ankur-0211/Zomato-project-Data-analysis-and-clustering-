@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+
+# Model & Pipeline Files
+*.pkl
+*.pickle
+*.joblib
+*.npy
+
+# Generated Data Files
+df_preprocessed.csv
+df_with_clusters.csv
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
